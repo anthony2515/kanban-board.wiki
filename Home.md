@@ -1,0 +1,1 @@
+ a simple personal project that replicates a Kanban Board where the user can add a backlog and move tasks to the next stages until it's done
